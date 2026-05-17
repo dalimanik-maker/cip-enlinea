@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Inglés Personalizado (CIP) - Rompe el Bloqueo del Inglés Profesional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles & Animations -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFCFF; /* Premium bright background with very soft blue-slate tint */
+            color: #1E293B; /* Elegant dark slate for body text readable contrast */
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        /* Custom Keyframe Animations */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.5; }
+            50% { transform: scale(1.05); opacity: 0.8; }
+            100% { transform: scale(0.95); opacity: 0.5; }
+        }
+        .animate-pulse-ring {
+            animation: pulse-ring 3s infinite ease-in-out;
+        }
+        /* Smooth transitions for interactive elements */
+        .transition-all-300 {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        /* Reveal animation styles */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Hardware acceleration wrapper for smooth parallax scroll */
+        #hero-parallax-bg {
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+
+<!-- STICKY NAVBAR -->
+<nav class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-lg border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <!-- Brand Identity - Only Logo Image as requested -->
+            <div class="flex items-center">
+                <img src="https://i.postimg.cc/cJLYjfVB/Logo-CIP-color-sin-fondo-Mesa-de-trabajo-1.png" alt="Centro de Inglés Personalizado (CIP)" class="h-14 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x50/ffffff/0a1c9c?text=CIP';">
+            </div>
+            
+            <!-- Immediate Call-to-Action on Desktop -->
+            <div class="hidden md:flex items-center gap-4">
+                <span class="text-xs font-semibold text-slate-500">Becas limitadas disponibles</span>
+                <button onclick="openModal()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#D13239] to-[#F67672] hover:from-[#CE2E34] hover:to-[#F47E7A] text-white font-bold text-xs tracking-wider uppercase transition-all-300 shadow-md shadow-red-500/10 hover:shadow-lg hover:shadow-red-500/25 transform hover:-translate-y-0.5 active:translate-y-0">
+                    Clase Muestra Gratis
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION WITH LIGHT CINEMATIC WORKSPACE STYLE & PARALLAX -->
+<section class="relative min-h-[90vh] flex items-center justify-center py-20 overflow-hidden bg-slate-100">
+    <!-- Parallax Background Layer -->
+    <div id="hero-parallax-bg" class="absolute inset-0 bg-cover bg-center z-0 scale-110" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=2000');"></div>
+    
+    <!-- Clean, high-contrast light gradient overlay to maintain exceptional legibility -->
+    <div class="absolute inset-0 bg-gradient-to-t from-[#FAFCFF] via-[#FAFCFF]/90 to-white/95 z-10"></div>
+    
+    <!-- Subtle overlay decorative dots -->
+    <div class="absolute inset-0 z-20 opacity-30 bg-[radial-gradient(#3553F1_1px,transparent_1px)] [background-size:20px_20px]"></div>
+
+    <!-- Main Content Container -->
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 z-30 text-center flex flex-col items-center">
+        <!-- Attention Grabber (Micro Badge) -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-8">
+            <span class="w-2 h-2 rounded-full bg-[#D13239] animate-ping"></span>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#0A1C9C]">Exclusivo para Profesionales y Ejecutivos</span>
+        </div>
+
+        <!-- Headline - Deep blue, highly commanding, high contrast -->
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-[#0A1C9C] tracking-tight leading-none max-w-4xl">
+            ¿Te quedas callado en las juntas de la oficina esperando que nadie te pregunte nada en inglés?
+        </h1>
+
+        <!-- Subheadline - Elegant dark gray text focusing on solution structure -->
+        <p class="mt-8 text-base sm:text-lg md:text-xl text-slate-600 font-medium leading-relaxed max-w-3xl">
+            Deja de esquivar reuniones, rechazar vacantes en LinkedIn y sentir ese vacío al terminar el día. Descubre el método de construcción guiada (L1/L2) y el ecosistema de apoyo CIP, diseñado específicamente para profesionales que temen hablar de forma atropellada y necesitan recuperar el control de su carrera sin el riesgo de volver a abandonar.
+        </p>
+
+        <!-- CTA Trigger Button with micro-pulse effect using logo red -->
+        <div class="mt-10 w-full sm:w-auto px-4 flex flex-col items-center gap-4">
+            <button onclick="openModal()" class="relative group w-full sm:w-auto px-10 py-5 bg-gradient-to-r from-[#D13239] via-[#D13239] to-[#F67672] rounded-2xl text-white font-extrabold text-base uppercase tracking-wider shadow-xl shadow-red-500/25 hover:shadow-2xl hover:shadow-red-500/40 transform hover:-translate-y-1 transition-all-300 active:translate-y-0">
+                <span class="absolute inset-0 w-full h-full rounded-2xl bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                <span class="flex items-center justify-center gap-3">
+                    Agendar mi clase muestra gratis
+                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </span>
+            </button>
+            <p class="text-xs text-slate-500 font-semibold">Cupos limitados a los primeros 20 profesionales registrados esta semana</p>
+        </div>
+    </div>
+</section>
+
+<!-- INITIAL SOCIAL PROOF ACCREDITATION BANNER (REFRESHED CLEAN STYLE) -->
+<section class="relative bg-white border-y border-slate-200/80 py-10 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-4">
+                <div class="p-3 bg-[#3AB7F1]/10 rounded-xl text-[#3553F1]">
+                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-[#0A1C9C] uppercase tracking-wider">Centro Certificador Autorizado</h3>
+                    <p class="text-xs text-slate-500 mt-1">Garantía oficial y preparación oficial para examen TOEFL.</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center justify-center md:justify-start gap-4 border-y md:border-y-0 md:border-x border-slate-200/80 py-6 md:py-0 md:px-8">
+                <div class="p-3 bg-[#FDE25C]/20 rounded-xl text-[#F49F1C]">
+                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-[#0A1C9C] uppercase tracking-wider">Método Natural L1/L2</h3>
+                    <p class="text-xs text-slate-500 mt-1">Construcción paso a paso sin traducción mental lenta.</p>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-center md:justify-start gap-4">
+                <div class="p-3 bg-[#F67672]/10 rounded-xl text-[#D13239]">
+                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-[#0A1C9C] uppercase tracking-wider">Plan de Estudios Estructurado</h3>
+                    <p class="text-xs text-slate-500 mt-1">Fluidez bilingüe comunicativa real en un plazo de 16 meses.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PAIN / EMPATHY SECTION (LIGHT ELEGANT DESIGN) -->
+<section class="relative bg-white py-24 z-30 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Dynamic Side Card representing the "Espina" / Sabotage (Clean Contrast) -->
+            <div class="lg:col-span-5 relative group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-[#3553F1]/10 to-transparent rounded-3xl blur-2xl opacity-50 group-hover:opacity-100 transition-opacity"></div>
+                <div class="relative bg-white border border-slate-200 p-8 sm:p-10 rounded-3xl shadow-xl backdrop-blur-md">
+                    <!-- Premium visual representing stagnation vs. potential -->
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-[#D13239]/10 border border-[#D13239]/20 flex items-center justify-center text-[#D13239]">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-slate-400 tracking-wider block uppercase">El ciclo de frustración</span>
+                            <span class="text-sm font-bold text-[#D13239] block">Zona de Confort Aparente</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        "Traduces texto en tu pantalla y lo entiendes perfectamente, pero a la hora de hablarlo... tu mente se congela y prefieres desaparecer de la llamada."
+                    </p>
+                    <div class="mt-6 pt-6 border-t border-slate-100 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-slate-400">¿Identificado con esto?</span>
+                        <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest flex items-center gap-1">
+                            Sigue leyendo
+                            <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content column -->
+            <div class="lg:col-span-7">
+                <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Ponle fin al autosabotaje profesional</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-[#0A1C9C] tracking-tight leading-tight">
+                    Sabes perfectamente que estás hecho para más.
+                </h2>
+                <div class="mt-6 text-slate-600 space-y-4 leading-relaxed text-sm sm:text-base">
+                    <p>
+                        Tienes la experiencia, tu trabajo actual te da cierta comodidad económica, pero hay una "espinita" que no te deja en paz: sabes que para dar el siguiente gran salto, necesitas hablar inglés.
+                    </p>
+                    <p>
+                        Has visto pasar vacantes con sueldos muy superiores a los que ganas hoy. Has querido tomar certificaciones internacionales para perfeccionar lo que haces, pero todo el contenido valioso está en inglés. Traduces texto en tu pantalla y lo entiendes, pero a la hora de hablarlo... todo cambia.
+                    </p>
+                    <p>
+                        No es que te falte capacidad. Es que arrastras el cansancio de intentar aprender con aplicaciones móviles que prometían ser un juego, o en escuelas tradicionales con horarios rígidos que terminaron acumulando polvo. En el fondo, te repites que el problema es tu falta de constancia y te da miedo volver a gastar en algo que vas a abandonar.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- AGITATE SECTION (SOFT TENSION CORAL-PINK GRADIENT BACKGROUND) -->
+<section class="relative bg-gradient-to-b from-[#F67672]/5 to-[#F67672]/10 border-y border-[#F67672]/15 py-24 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header to set up tension -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-xs font-bold text-[#D13239] uppercase tracking-widest block mb-3">La Verdere Fuga de Oportunidades</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0A1C9C] tracking-tight leading-tight">
+                El costo real de quedarte en tu zona de confort
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base">
+                Cierra los ojos y recuerda lo que pasa en tu día a día laboral:
+            </p>
+        </div>
+
+        <!-- Agitate Scenarios - Clean high-contrast cards -->
+        <div class="space-y-6">
+            
+            <!-- Scenario 1 -->
+            <div class="group bg-white border border-slate-200 p-6 sm:p-8 rounded-2xl flex flex-col md:flex-row gap-6 hover:border-[#D13239]/30 transition-all-300 shadow-sm">
+                <div class="flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 bg-[#D13239]/10 rounded-xl flex items-center justify-center text-[#D13239]">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#D13239] transition-colors">El congelamiento de los 5 minutos antes:</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                        Te llega la convocatoria en Outlook o Google Calendar para una reunión con directivos o clientes extranjeros. Sientes un nudo en el estómago. Si puedes inventar una excusa para faltar, lo haces. Si es obligatorio conectarte, apagas la cámara y rezas para pasar desapercibido.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Scenario 2 -->
+            <div class="group bg-white border border-slate-200 p-6 sm:p-8 rounded-2xl flex flex-col md:flex-row gap-6 hover:border-[#D13239]/30 transition-all-300 shadow-sm">
+                <div class="flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 bg-[#D13239]/10 rounded-xl flex items-center justify-center text-[#D13239]">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#D13239] transition-colors">El silencio frustrante:</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                        Durante la junta, escuchas un problema del que tú tienes la respuesta exacta. Sabes cómo resolverlo. Pero te paralizas. No quieres hablar frente a tus colegas y sonar de forma atropellada o cometer un error gramatical. El miedo a la crítica, a la burla y al rechazo te gana.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Scenario 3 -->
+            <div class="group bg-white border border-slate-200 p-6 sm:p-8 rounded-2xl flex flex-col md:flex-row gap-6 hover:border-[#D13239]/30 transition-all-300 shadow-sm">
+                <div class="flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 bg-[#D13239]/10 rounded-xl flex items-center justify-center text-[#D13239]">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 13l-3 3m0 0l-3-3m3 3V8m0 13a9 9 0 110-18 9 9 0 010 18z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#D13239] transition-colors">El vacío del cierre:</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                        Cuando el jefe dice "¿Alguien quiere agregar algo más?", miras tu teclado, mantienes el micrófono en silencio y esperas los tres segundos más largos de tu jornada. Al colgar la sesión de Zoom, sientes dos cosas: un alivio inmediato porque el peligro ya pasó, y un vacío profundo porque sabes que te acabas de hacer más pequeño profesionalmente.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Strong emotional closing of Agitate section -->
+        <div class="mt-16 text-center border-t border-[#F67672]/20 pt-10">
+            <p class="text-base sm:text-lg md:text-xl text-[#D13239] font-bold max-w-2xl mx-auto leading-relaxed">
+                ¿Cuánto dinero y cuántos años de crecimiento estás dispuesto a seguir dejando sobre la mesa por el miedo a ser juzgado?
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MECHANISM SECTION (ELEVATED ALIVIO / SOFT LIGHT BLUE AND WHITE PALETTE) -->
+<section class="relative bg-[#FAFCFF] py-24 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-20">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Tu Red de Seguridad Garantizada</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0A1C9C] tracking-tight leading-tight">
+                Por qué esta vez SÍ vas a ser constante: El Ecosistema CIP
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                El error no fue tuyo; fue del formato. Las apps te dan una racha de días pero te dejan solo cuando tienes dudas. Las escuelas tradicionales te arrojan a un grupo avanzado a hablar 100% en inglés desde el primer día, elevando tus niveles de estrés y provocando tu abandono.
+            </p>
+            <div class="mt-6 inline-block bg-[#3AB7F1]/10 border border-[#3AB7F1]/20 rounded-2xl px-6 py-4">
+                <p class="text-sm text-[#0A1C9C] font-semibold">
+                    En el Centro de Inglés Personalizado (CIP) no compras un curso de inglés; te integras a un <span class="underline font-bold text-[#3553F1]">Océano Azul de Contención y Acompañamiento</span> diseñado para que sea matemáticamente imposible rendirte.
+                </p>
+            </div>
+        </div>
+
+        <!-- The 3 Pillars of CIP Mechanism (Clean White Cards with subtle shadows) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Pillar 1: Metodología L1/L2 -->
+            <div class="relative group bg-white border border-slate-200 p-8 rounded-2xl flex flex-col justify-between hover:border-[#3553F1]/40 transition-all-300 shadow-md">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-[#3AB7F1]/10 border border-[#3AB7F1]/20 flex items-center justify-center text-[#3553F1] mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#3553F1] transition-colors">Metodología L1/L2 (Bloques de Lego)</h3>
+                    <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                        Si estás en un nivel básico, no te forzamos. Aprendes tu segunda lengua (L2) desde tu estructura mental materna (L1 - Español). Entenderás la sintaxis sin estrés. Conforme construyes confianza paso a paso (como bloques de Lego), el profesor te migrará de forma guiada a clases 100% en inglés a partir del 5º mes (Intermedio 1).
+                    </p>
+                </div>
+                <!-- Visual Lego levels indicator using requested custom colors from the image -->
+                <div class="mt-6 pt-6 border-t border-slate-100">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Progreso por Bloques</span>
+                    <div class="flex gap-2">
+                        <!-- Yellow Badge -->
+                        <div class="flex-1 h-3 rounded bg-[#FDE25C] shadow-sm" title="Básico: Mes 1 al 4 (Yellow)"></div>
+                        <!-- Orange Badge -->
+                        <div class="flex-1 h-3 rounded bg-[#F49F1C] shadow-sm" title="Intermedio 1: Mes 5+ (Orange)"></div>
+                        <!-- Salmon/Coral Badge -->
+                        <div class="flex-1 h-3 rounded bg-[#F67672] shadow-sm" title="Avanzado (Coral)"></div>
+                        <!-- Primary Red Badge -->
+                        <div class="flex-1 h-3 rounded bg-[#D13239] shadow-sm" title="Perfeccionamiento (Red)"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 2: Asesor Educativo de Retención -->
+            <div class="relative group bg-white border border-slate-200 p-8 rounded-2xl flex flex-col justify-between hover:border-[#3553F1]/40 transition-all-300 shadow-md">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-[#F67672]/10 border border-[#F67672]/20 flex items-center justify-center text-[#D13239] mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#D13239] transition-colors">El Asesor Educativo de Retención</h3>
+                    <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                        No estás solo frente a una pantalla. Si faltas a una clase o vemos que tu ritmo disminuye, tu asesor personal te contactará de inmediato. No para regañarte, sino para ayudarte a resolver tus dudas, guiarte en el uso de las herramientas and mantener tu compromiso activo cuando la motivación falle.
+                    </p>
+                </div>
+                <div class="mt-6 pt-6 border-t border-slate-100 flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-[#3553F1]/10 flex items-center justify-center">
+                        <svg class="w-4 h-4 text-[#3553F1]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                    <span class="text-xs font-bold text-[#3553F1]">Contención activa semanal</span>
+                </div>
+            </div>
+
+            <!-- Pillar 3: Clases Extra Help -->
+            <div class="relative group bg-white border border-slate-200 p-8 rounded-2xl flex flex-col justify-between hover:border-[#3553F1]/40 transition-all-300 shadow-md">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-[#FDE25C]/20 border border-[#FDE25C]/40 flex items-center justify-center text-[#F49F1C] mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-[#F49F1C] transition-colors">Clases Extra Help (Tu red de seguridad)</h3>
+                    <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+                        ¿Tuviste un día complicado en la oficina y perdiste tu clase diaria? No pasa nada. Los miércoles y viernes a las 3:00 PM tienes asesorías personalizadas para reponer la lección. Si no puedes a esa hora, te asignamos como oyente en otro grupo. Jamás te quedarás atrás.
+                    </p>
+                </div>
+                <div class="mt-6 pt-6 border-t border-slate-100 flex items-center gap-2">
+                    <span class="text-xs font-semibold text-slate-500">Recuperación garantizada:</span>
+                    <span class="text-xs font-bold text-[#F49F1C] bg-[#FDE25C]/20 border border-[#FDE25C]/50 px-2.5 py-1 rounded-md">Miércoles y Viernes</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- BENEFITS SECTION -->
+<section class="relative bg-white border-t border-slate-100 py-24 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">La Estructura Correcta</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0A1C9C] tracking-tight leading-tight">
+                Todo lo que necesitas para perder el miedo y dominar el idioma
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base">
+                Nuestra estructura está armada para cubrir cada flanco de tu aprendizaje de lunes a viernes:
+            </p>
+        </div>
+
+        <!-- Asymmetrical layout or styled cards for benefits (Clean light grey cards) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Benefit 1 -->
+            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-xl hover:border-[#3553F1]/30 transition-all-300">
+                <div class="w-12 h-12 bg-[#3553F1]/10 rounded-xl flex items-center justify-center text-[#3553F1] mb-6 group-hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Flexibilidad absoluta de horarios:</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Clases en vivo vía Zoom de una hora diaria. Elige tu horario desde las 6:00 AM hasta las 10:00 PM según tus juntas de oficina. ¿Prefieres el fin de semana? Tenemos opciones sabatinas de 3 horas continuas (8:00 AM a 11:00 AM o 11:00 AM a 2:00 PM).
+                </p>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-xl hover:border-[#3553F1]/30 transition-all-300">
+                <div class="w-12 h-12 bg-[#3553F1]/10 rounded-xl flex items-center justify-center text-[#3553F1] mb-6 group-hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Interactividad Fuera de Clase (CIP GYM):</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Acceso gratuito a nuestra plataforma interactiva para entrenar tu oído y vocabulario en tus tiempos libres (incluso en esos minutos de Netflix).
+                </p>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-xl hover:border-[#3553F1]/30 transition-all-300">
+                <div class="w-12 h-12 bg-[#3553F1]/10 rounded-xl flex items-center justify-center text-[#3553F1] mb-6 group-hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Simulación del Mundo Real:</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Entrevistas 1 a 1 de Speaking periódicas para medir tu avance real y saber exactamente qué debes pulir antes de tu siguiente entrevista laboral o junta directiva.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Repeated Mid-Page Conversion Booster -->
+        <div class="mt-16 text-center">
+            <button onclick="openModal()" class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-[#D13239] hover:bg-[#CE2E34] text-white font-extrabold text-sm uppercase tracking-wider shadow-lg shadow-red-500/15 transform hover:-translate-y-0.5 transition-all-300 active:translate-y-0">
+                Perder el miedo ahora mismo
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIALS SECTION (SOCIAL PROOF - LIGHT GRACEFUL LAYOUT) -->
+<section class="relative bg-slate-50 border-y border-slate-200/50 py-24 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Historias de Transformación Real</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0A1C9C] tracking-tight leading-tight">
+                De la zona de evasión al éxito bilingüe
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            
+            <!-- Testimonial 1 -->
+            <div class="bg-white border border-slate-200 p-8 rounded-3xl relative flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                <div>
+                    <!-- Trust Stars visual representation with elegant SVG stars -->
+                    <div class="flex gap-1 mb-4 text-[#F49F1C]">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        "Evitaba las llamadas globales en mi empresa porque sentía que mi pronunciación era terrible. En CIP entendieron que mi problema era el miedo al ridículo. El método L1/L2 me dio la estructura que las apps nunca me enseñaron. Hoy ya no me escondo en las reuniones."
+                    </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-slate-100">
+                    <span class="text-sm font-bold text-[#0A1C9C] block">Carlos M.</span>
+                    <span class="text-xs text-slate-500 block font-semibold">Líder de Soporte Técnico</span>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-white border border-slate-200 p-8 rounded-3xl relative flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                <div>
+                    <!-- Trust Stars -->
+                    <div class="flex gap-1 mb-4 text-[#F49F1C]">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed italic">
+                        "Pensaba que no tenía tiempo y que volvería a tirar mi dinero. El seguimiento del Asesor Educativo fue lo que marcó la diferencia; cuando quise tirar la toalla en el segundo mes, me ayudaron a reajustar mi horario y continuar. Acabo de aplicar a mi primera vacante bilingüe con total confianza."
+                    </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-slate-100">
+                    <span class="text-sm font-bold text-[#0A1C9C] block">Diana R.</span>
+                    <span class="text-xs text-slate-500 block font-semibold">Ejecutiva de Operaciones</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FASCINATIONS / BULLET RESTRUCTURING -->
+<section class="relative bg-white py-24 z-30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-16">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Secretos de la Metodología</span>
+            <h2 class="text-3xl font-black text-[#0A1C9C] tracking-tight leading-tight">
+                Lo que descubrirás dentro de nuestro ecosistema
+            </h2>
+        </div>
+
+        <div class="space-y-6">
+            
+            <!-- Fascination 1 -->
+            <div class="flex items-start gap-4 p-5 rounded-xl hover:bg-slate-50 transition-colors">
+                <div class="flex-shrink-0 mt-1">
+                    <div class="w-6 h-6 bg-[#3AB7F1]/20 rounded-lg flex items-center justify-center text-[#3553F1]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    Cómo usar el método <strong class="text-slate-900 font-bold">"Bloques de Lego" (L1/L2)</strong> para estructurar ideas complejas de negocio en inglés desde tu primera semana, eliminando la traducción mental lenta.
+                </p>
+            </div>
+
+            <!-- Fascination 2 -->
+            <div class="flex items-start gap-4 p-5 rounded-xl hover:bg-slate-50 transition-colors">
+                <div class="flex-shrink-0 mt-1">
+                    <div class="w-6 h-6 bg-[#3AB7F1]/20 rounded-lg flex items-center justify-center text-[#3553F1]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    El secreto detrás de los <strong class="text-slate-900 font-bold">talleres de los martes</strong> para reprogramar la respuesta de ansiedad antes de que abras el micrófono en una junta de Zoom.
+                </p>
+            </div>
+
+            <!-- Fascination 3 -->
+            <div class="flex items-start gap-4 p-5 rounded-xl hover:bg-slate-50 transition-colors">
+                <div class="flex-shrink-0 mt-1">
+                    <div class="w-6 h-6 bg-[#3AB7F1]/20 rounded-lg flex items-center justify-center text-[#3553F1]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    Por qué el contenido de las <strong class="text-slate-900 font-bold">apps tradicionales</strong> está diseñado para mantenerte entretenido pero falla al prepararte para negociar un aumento de sueldo.
+                </p>
+            </div>
+
+            <!-- Fascination 4 -->
+            <div class="flex items-start gap-4 p-5 rounded-xl hover:bg-slate-50 transition-colors">
+                <div class="flex-shrink-0 mt-1">
+                    <div class="w-6 h-6 bg-[#3AB7F1]/20 rounded-lg flex items-center justify-center text-[#3553F1]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    La forma exacta en que las clases <strong class="text-slate-900 font-bold">"Extra Help"</strong> de los miércoles y viernes rescatan tu semana laboral si tuviste una emergencia en la oficina, impidiendo que pierdas el hilo del curso.
+                </p>
+            </div>
+
+            <!-- Fascination 5 -->
+            <div class="flex items-start gap-4 p-5 rounded-xl hover:bg-slate-50 transition-colors">
+                <div class="flex-shrink-0 mt-1">
+                    <div class="w-6 h-6 bg-[#3AB7F1]/20 rounded-lg flex items-center justify-center text-[#3553F1]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    Cómo descubrir el nivel real de tu fluidez verbal mediante nuestras <strong class="text-slate-900 font-bold">entrevistas 1 a 1 de speaking</strong>, sin pasar por la humillación de un examen tradicional punitivo.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- OFFER SECTION WITH BECA, VALUE STACK, & BONUSES (PREMIUM DEEP BLUE ACCENTS) -->
+<section id="oferta" class="relative bg-[#FAFCFF] py-24 z-30 overflow-hidden border-t border-slate-200">
+    <!-- Visual background accent -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-[#3AB7F1]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Oportunidad Limitada</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-[#0A1C9C] tracking-tight leading-tight">
+                Una oportunidad exclusiva para tomar el control de tu carrera hoy
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base">
+                Queremos que pruebes nuestro ecosistema sin que el dinero sea una barrera de entrada. Por tiempo limitado, estamos abriendo únicamente <strong class="text-[#D13239]">20 lugares</strong> con un beneficio sin precedentes.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            
+            <!-- Value stack Column (Includes Membership & Redesigned Bonuses) -->
+            <div class="lg:col-span-7 flex flex-col justify-between space-y-8">
+                
+                <!-- Included with Membership Box -->
+                <div class="bg-white border border-slate-200 p-8 rounded-2xl shadow-sm">
+                    <h3 class="text-lg font-bold text-[#0A1C9C] mb-6 flex items-center gap-3">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#3553F1]"></span>
+                        Tu Membresía CIP con Acceso Total incluye:
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1 text-[#3553F1]">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-slate-600"><strong class="text-slate-900">Clases online en vivo de lunes a viernes (o sabatinas)</strong> vía Zoom con profesores expertos.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1 text-[#3553F1]">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-slate-600"><strong class="text-slate-900">Acceso ilimitado a la plataforma interactiva CIP GYM</strong> (Totalmente gratis al ser miembro).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-1 text-[#3553F1]">
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <span class="text-sm text-slate-600"><strong class="text-slate-900">Club de Conversación los viernes</strong> con teachers nativos para acelerar tu fluidez real (Totalmente gratis al ser miembro).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- REDESIGNED PREMIUM BONUSES SECTION (HIGH CONTRAST / NO TEXT-XS) -->
+                <div class="bg-white border border-slate-200 p-8 sm:p-10 rounded-2xl shadow-md space-y-8">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-slate-100 pb-5 gap-4">
+                        <h3 class="text-xl sm:text-2xl font-black text-[#0A1C9C] flex items-center gap-3">
+                            <span class="w-3 h-3 rounded-full bg-[#F49F1C] animate-pulse"></span>
+                            Bonos Exclusivos Incluidos:
+                        </h3>
+                        <span class="inline-flex self-start sm:self-auto px-4 py-1.5 bg-[#FDE25C]/20 border border-[#F49F1C]/40 text-[#F49F1C] text-xs font-black tracking-widest rounded-full uppercase">
+                            Regalo de Inscripción
+                        </span>
+                    </div>
+                    
+                    <div class="space-y-8">
+                        
+                        <!-- Bono 1: Talleres de Práctica Diaria (Redesigned with Calendar Grid Layout) -->
+                        <div class="p-6 bg-slate-50 border border-slate-200/80 rounded-2xl space-y-4">
+                            <div class="flex items-center justify-between flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-[#3553F1]/10 text-[#3553F1] text-xs font-bold uppercase tracking-widest rounded-md border border-[#3553F1]/20">Bono #1</span>
+                                <span class="text-xs font-semibold text-slate-400">Acceso de Lunes a Viernes</span>
+                            </div>
+                            
+                            <h4 class="text-lg sm:text-xl font-extrabold text-[#0A1C9C]">
+                                Talleres de Práctica Diaria (7:00 PM):
+                            </h4>
+                            
+                            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                Sesiones temáticas altamente enfocadas en destruir las debilidades que te impiden hablar con total libertad y naturalidad laboral:
+                            </p>
+                            
+                            <!-- Weekday Calendar Cards for Bono #1 -->
+                            <div class="grid grid-cols-1 sm:grid-cols-5 gap-3 mt-4">
+                                <!-- Lunes -->
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col items-center text-center shadow-sm">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#3553F1] mb-2"></span>
+                                    <span class="text-xs font-black text-[#0A1C9C] uppercase tracking-wider block">Lunes</span>
+                                    <span class="text-xs text-slate-600 font-bold mt-2">Lectura y Comprensión</span>
+                                </div>
+                                <!-- Martes -->
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col items-center text-center shadow-sm">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#D13239] mb-2"></span>
+                                    <span class="text-xs font-black text-[#0A1C9C] uppercase tracking-wider block">Martes</span>
+                                    <span class="text-xs text-[#D13239] font-black mt-2">Romper el Miedo</span>
+                                </div>
+                                <!-- Miércoles -->
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col items-center text-center shadow-sm">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#F49F1C] mb-2"></span>
+                                    <span class="text-xs font-black text-[#0A1C9C] uppercase tracking-wider block">Miércoles</span>
+                                    <span class="text-xs text-slate-600 font-bold mt-2">Clínica de Gramática</span>
+                                </div>
+                                <!-- Jueves -->
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col items-center text-center shadow-sm">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#3AB7F1] mb-2"></span>
+                                    <span class="text-xs font-black text-[#0A1C9C] uppercase tracking-wider block">Jueves</span>
+                                    <span class="text-xs text-slate-600 font-bold mt-2">Inglés de Oficina</span>
+                                </div>
+                                <!-- Viernes -->
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-col items-center text-center shadow-sm">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#F67672] mb-2"></span>
+                                    <span class="text-xs font-black text-[#0A1C9C] uppercase tracking-wider block">Viernes</span>
+                                    <span class="text-xs text-slate-600 font-bold mt-2">Música y Cine</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bono 2: Inmersión de Vocabulario Natural -->
+                        <div class="p-6 bg-slate-50 border border-slate-200/80 rounded-2xl flex flex-col md:flex-row gap-6 items-start">
+                            <div class="flex-shrink-0 p-3 bg-white border border-slate-200 rounded-xl text-[#D13239] shadow-sm">
+                                <!-- Chat / Speech Bubbles SVG -->
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
+                                </svg>
+                            </div>
+                            <div class="space-y-2 flex-grow">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-3 py-1 bg-[#D13239]/10 text-[#D13239] text-xs font-bold uppercase tracking-widest rounded-md border border-[#D13239]/20">Bono #2</span>
+                                    <span class="text-xs font-semibold text-slate-400">Mar a Jue 8:00 PM</span>
+                                </div>
+                                <h4 class="text-lg sm:text-xl font-extrabold text-[#0A1C9C]">
+                                    Inmersión de Vocabulario Natural:
+                                </h4>
+                                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                    Aprende a dominar los <strong class="text-[#0A1C9C] font-bold">idioms y phrasal verbs</strong> indispensables. El tipo de lenguaje natural y fluido que usan los ejecutivos extranjeros en juntas reales y que ningún libro tradicional enseña.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Bono 3: Workshops de Éxito Profesional -->
+                        <div class="p-6 bg-slate-50 border border-slate-200/80 rounded-2xl flex flex-col md:flex-row gap-6 items-start">
+                            <div class="flex-shrink-0 p-3 bg-white border border-slate-200 rounded-xl text-[#F49F1C] shadow-sm">
+                                <!-- Suitcase / Briefcase SVG -->
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div class="space-y-2 flex-grow">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-3 py-1 bg-[#F49F1C]/10 text-[#F49F1C] text-xs font-bold uppercase tracking-widest rounded-md border border-[#F49F1C]/20">Bono #3</span>
+                                    <span class="text-xs font-semibold text-slate-400">Miércoles de Talleres</span>
+                                </div>
+                                <h4 class="text-lg sm:text-xl font-extrabold text-[#0A1C9C]">
+                                    Workshops de Éxito Profesional:
+                                </h4>
+                                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                                    Simulacros y dinámicas interactivas aplicadas directamente a situaciones cotidianas de alta relevancia, como pasar con éxito una entrevista de trabajo bilingüe o atender clientes internacionales.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pricing Box Column (High Impact Premium Dark contrast card inside light theme) -->
+            <div class="lg:col-span-5 flex">
+                <div class="w-full bg-gradient-to-b from-[#0A1C9C] to-[#3553F1] border-2 border-[#3AB7F1] p-8 sm:p-10 rounded-3xl flex flex-col justify-between shadow-2xl relative text-white">
+                    <!-- Absolute Tag for urgency using Logo Red to Coral gradient -->
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#D13239] to-[#F67672] px-6 py-1.5 rounded-full shadow-lg">
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-white block">BECA DEL 67% ACTIVA</span>
+                    </div>
+
+                    <div>
+                        <div class="text-center mt-4">
+                            <span class="text-xs font-semibold text-[#3AB7F1] tracking-wider block uppercase">Pago Regular</span>
+                            <span class="text-xl text-slate-300 line-through font-bold block mt-1">$2,475 MXN</span>
+                            <span class="text-xs font-semibold text-slate-300 block mt-1">por bloque de 4 semanas</span>
+                        </div>
+
+                        <!-- Visual transition arrow with SVG -->
+                        <div class="flex justify-center my-6">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-[#FDE25C] animate-bounce">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- New Special Price -->
+                        <div class="text-center p-6 bg-white/5 rounded-2xl border border-white/10 shadow-inner">
+                            <span class="text-xs font-bold text-[#FDE25C] uppercase tracking-widest block">Beneficio Especial</span>
+                            <span class="text-4xl sm:text-5xl font-black text-white block mt-2">$799 MXN</span>
+                            <span class="text-xs font-bold text-emerald-300 block mt-1">Tu pago fijo se congela cada 4 semanas</span>
+                            <p class="text-[10px] text-slate-300 mt-3 leading-relaxed">Sin contratos de permanencia forzada. Pagas mes a mes manteniendo tu precio especial.</p>
+                        </div>
+                    </div>
+
+                    <!-- CTA trigger and secure locks inside offering -->
+                    <div class="mt-8 space-y-4">
+                        <button onclick="openModal()" class="w-full py-4 bg-gradient-to-r from-[#D13239] to-[#F67672] rounded-xl text-white font-extrabold text-sm tracking-wider uppercase transition-all-300 shadow-lg shadow-red-500/20 hover:shadow-red-500/40 transform hover:-translate-y-0.5 active:translate-y-0">
+                            Solicitar Beca Especial CIP
+                        </button>
+                        
+                        <div class="flex items-center justify-center gap-2 text-xs text-slate-300">
+                            <!-- Security lock SVG -->
+                            <svg class="w-4 h-4 text-[#FDE25C]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                            <span>Garantía de reembolso de 30 días incluida</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- RISK REVERSAL WARRANTY (BEAUTIFUL SOFT YELLOW ACCENT BACKGROUND) -->
+<section class="relative bg-gradient-to-b from-[#FDE25C]/15 to-[#FDE25C]/5 border-y border-[#F49F1C]/25 py-24 z-30 overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
+        
+        <!-- Gold/Yellow Badge representation with SVGs -->
+        <div class="w-20 h-20 bg-white border border-[#F49F1C]/35 rounded-full flex items-center justify-center text-[#F49F1C] mx-auto mb-8 shadow-md">
+            <svg class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+        </div>
+
+        <span class="text-xs font-bold text-[#F49F1C] uppercase tracking-widest block mb-3">Garantía CIP de Riesgo Cero Absoluto</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0A1C9C] tracking-tight leading-tight max-w-2xl mx-auto">
+            Estamos tan seguros de la robustez de nuestro ecosistema que asumimos todo el riesgo por ti
+        </h2>
+        
+        <p class="mt-6 text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl mx-auto">
+            Inscríbete hoy aprovechando la beca de $799. Usa las clases en vivo, entra a la plataforma CIP GYM, asiste al club de conversación y aprovecha los talleres diarios. Si durante tu primer mes consideras que nuestro método no te ha ayudado a avanzar o no sientes el respaldo prometido, te devolvemos el 100% de tu dinero. Sin preguntas incómodas, sin complicaciones. Tu crecimiento está asegurado o no pagas nada.
+        </p>
+
+    </div>
+</section>
+
+<!-- FAQ SECTION (SMOOTH LIGHT ACCORDIONS) -->
+<section class="relative bg-slate-50 py-24 z-30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-16">
+            <span class="text-xs font-bold text-[#3553F1] uppercase tracking-widest block mb-3">Respuestas Claras</span>
+            <h2 class="text-3xl font-black text-[#0A1C9C] tracking-tight leading-tight">
+                Preguntas frecuentes sobre tu futuro bilingüe
+            </h2>
+        </div>
+
+        <!-- FAQ Stack -->
+        <div class="space-y-4">
+            
+            <!-- FAQ item 1 -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all-300 shadow-sm">
+                <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 text-slate-800 hover:text-[#3553F1] transition-colors">
+                    <span class="font-bold text-sm sm:text-base text-[#0A1C9C]">¿Qué pasa si ya tengo un poco de conocimiento de inglés y no quiero empezar desde cero?</span>
+                    <span class="flex-shrink-0 text-[#3553F1] transition-transform duration-300">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50">
+                    <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        Perfecto. Al dar clic en el botón, un asesor te guiará para realizar un examen diagnóstico personalizado. Evaluaremos tus habilidades reales y te asignaremos al bloque exacto que te corresponda (Básico, Intermedio, Avanzado o Perfeccionamiento) para que no pierdas tiempo.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ item 2 -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all-300 shadow-sm">
+                <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 text-slate-800 hover:text-[#3553F1] transition-colors">
+                    <span class="font-bold text-sm sm:text-base text-[#0A1C9C]">¿Realmente puedo aprender si siento que no tengo tiempo por el trabajo?</span>
+                    <span class="flex-shrink-0 text-[#3553F1] transition-transform duration-300">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50">
+                    <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        Sí. Nuestro ecosistema está diseñado para profesionales ocupados. Las clases duran solo una hora al día con opciones desde las 6:00 AM hasta las 10:00 PM. Además, si un día se te complica, las asesorías Extra Help y los talleres temáticos te permiten recuperar el ritmo fácilmente.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ item 3 -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all-300 shadow-sm">
+                <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 text-slate-800 hover:text-[#3553F1] transition-colors">
+                    <span class="font-bold text-sm sm:text-base text-[#0A1C9C]">¿Cómo sé que esta vez no voy a abandonar como en otros cursos?</span>
+                    <span class="flex-shrink-0 text-[#3553F1] transition-transform duration-300">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50">
+                    <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        Porque a diferencia de los cursos tradicionales donde eres un número más, en CIP cuentas con un Asesor Educativo cuyo único trabajo es monitorear tu asistencia y progreso. Si detectamos que bajas el ritmo, intervenimos de inmediato para darte soluciones de horarios y apoyo técnico. No te dejamos solo.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ item 4 -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all-300 shadow-sm">
+                <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 text-slate-800 hover:text-[#3553F1] transition-colors">
+                    <span class="font-bold text-sm sm:text-base text-[#0A1C9C]">¿A partir de qué momento las clases son completamente en inglés?</span>
+                    <span class="flex-shrink-0 text-[#3553F1] transition-transform duration-300">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50">
+                    <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        Para cuidar tus niveles de estrés y asegurar que comprendas las bases de la sintaxis, los primeros 4 meses (Nivel Básico) usamos la metodología mixta L1/L2. A partir del 5º mes (Intermedio 1), cuando tu confianza y vocabulario estén sólidos, las clases pasan a ser 100% en inglés de forma natural.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ item 5 -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all-300 shadow-sm">
+                <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 text-slate-800 hover:text-[#3553F1] transition-colors">
+                    <span class="font-bold text-sm sm:text-base text-[#0A1C9C]">¿Cuáles son los días y horarios disponibles para la clase muestra?</span>
+                    <span class="flex-shrink-0 text-[#3553F1] transition-transform duration-300">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 bg-slate-50">
+                    <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        Nuestras clases muestra se llevan a cabo los días Lunes, Martes, Jueves y Viernes a las 9:00 PM (Hora CDMX) a través de Zoom. Es el espacio perfecto para que vivas la experiencia del método antes de tomar cualquier decisión.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Repeated Bottom Conversion Trigger -->
+        <div class="mt-16 text-center">
+            <button onclick="openModal()" class="inline-flex items-center gap-3 px-10 py-5 rounded-2xl bg-gradient-to-r from-[#D13239] to-[#F67672] hover:from-[#CE2E34] hover:to-[#F47E7A] text-white font-extrabold text-base uppercase tracking-wider shadow-lg shadow-red-500/10 transform hover:-translate-y-0.5 transition-all-300 active:translate-y-0">
+                Agendar mi clase muestra gratis
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER & LEGAL DISCLAIMER (CLEAN LIGHT GREY FOOTER) -->
+<footer class="bg-slate-100 border-t border-slate-200 py-16 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+            
+            <!-- Branding details - Only Logo Image as requested -->
+            <div class="md:col-span-4 space-y-4">
+                <div class="flex items-center justify-center md:justify-start">
+                    <img src="https://i.postimg.cc/cJLYjfVB/Logo-CIP-color-sin-fondo-Mesa-de-trabajo-1.png" alt="CIP Logo" class="h-14 w-auto object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x50/ffffff/0a1c9c?text=CIP';">
+                </div>
+                <p class="text-xs text-slate-500 max-w-sm">
+                    Acompañamiento premium y metodologías disruptivas estructuradas para potenciar el perfil profesional de ejecutivos hispanohablantes.
+                </p>
+            </div>
+
+            <!-- Links list -->
+            <div class="md:col-span-8 flex flex-col justify-between space-y-8">
+                <div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4">
+                    <a href="#" class="text-xs text-slate-500 hover:text-[#3553F1] transition-colors font-medium">Política de Privacidad</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-[#3553F1] transition-colors font-medium">Términos de Servicio</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-[#3553F1] transition-colors font-medium">Uso de Cookies</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-[#3553F1] transition-colors font-medium">Soporte CIP</a>
+                </div>
+
+                <!-- Strategic Disclaimer (Facebook Ads Requirement) -->
+                <p class="text-[10.5px] text-slate-500 leading-relaxed text-center md:text-right max-w-4xl ml-auto">
+                    Este sitio web no es parte de la plataforma de Facebook ni de Facebook Inc. Además, este sitio no está respaldado por Facebook de ninguna manera. FACEBOOK es una marca registrada de FACEBOOK, Inc. Los resultados profesionales y de ingresos mencionados son ejemplos de casos de éxito y dependen completamente del compromiso, asistencia y práctica del estudiante utilizando el ecosistema proporcionado.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-slate-200 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-slate-500 font-medium">
+                &copy; <span id="current-year"></span> Centro de Inglés Personalizado (CIP). Todos los derechos reservados.
+            </p>
+            <div class="flex items-center gap-2 text-xs text-slate-500 font-medium">
+                <span>Diseñado con pasión por conversiones</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-[#D13239]"></span>
+                <span>Optimizado para Mobile</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- CONDITIONAL BRANCHING DIALOG MODAL (PREVENTS ACCIDENTAL ABANDONMENT - REFRESHED LIGHT SYSTEM) -->
+<div id="cta-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
+    <!-- Click outside boundary wrapper -->
+    <div class="absolute inset-0" onclick="closeModal()"></div>
+    
+    <!-- Dialog Box Content (Premium light mode) -->
+    <div class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 max-w-md w-full shadow-2xl z-10 transform scale-95 transition-transform duration-300">
+        <!-- Close button SVG -->
+        <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 transition-colors">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <div class="text-center">
+            <!-- Dynamic Micro Icon -->
+            <div class="w-12 h-12 rounded-xl bg-[#3AB7F1]/10 border border-[#3AB7F1]/20 flex items-center justify-center text-[#3553F1] mx-auto mb-6">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+            </div>
+            
+            <h3 class="text-xl font-bold text-[#0A1C9C] tracking-tight">Personaliza tu punto de inicio</h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-500">Selecciona la opción que mejor describa tu nivel actual de inglés para asignarte la ruta correcta en WhatsApp:</p>
+        </div>
+
+        <!-- Segmentation Actions (Updated with your custom WhatsApp number) -->
+        <div class="mt-8 space-y-4">
+            
+            <!-- Option A: Prior Knowledge (Diagnostic) -->
+            <a href="https://wa.me/525618439870?text=Hola,%20quiero%20programar%20mi%20Examen%20Diagn%C3%B3stico%20con%20un%20Asesor%20CIP.%20Tengo%20conocimientos%20previos." target="_blank" onclick="closeModal()" class="group flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#3553F1]/40 hover:bg-white transition-all-300">
+                <div class="flex-shrink-0 mt-0.5">
+                    <div class="w-8 h-8 rounded-lg bg-[#3AB7F1]/10 text-[#3553F1] flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <span class="text-sm font-bold text-[#0A1C9C] block group-hover:text-[#3553F1] transition-colors">Ya tengo conocimientos previos</span>
+                    <span class="text-xs text-slate-500 block mt-0.5 font-medium">Quiero un Examen Diagnóstico Guiado con un Asesor para ubicar mi nivel.</span>
+                </div>
+            </a>
+
+            <!-- Option B: No Prior Knowledge / Absolute Zero (Class Reservation) -->
+            <a href="https://wa.me/525618439870?text=Hola,%20quiero%20agendar%20mi%20Clase%20Muestra%20Gratis%20de%20las%209:00%20PM.%20Inicio%20desde%20cero." target="_blank" onclick="closeModal()" class="group flex items-start gap-4 p-4 rounded-2xl bg-[#FDE25C]/10 border border-[#F49F1C]/20 hover:border-[#F49F1C] hover:bg-[#FDE25C]/5 transition-all-300">
+                <div class="flex-shrink-0 mt-0.5">
+                    <div class="w-8 h-8 rounded-lg bg-[#FDE25C]/30 text-[#F49F1C] flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <span class="text-sm font-bold text-[#0A1C9C] block group-hover:text-[#F49F1C] transition-colors">Inicio desde cero / Básico</span>
+                    <span class="text-xs text-slate-500 block mt-0.5 font-medium">Quiero agendar mi Clase Muestra Gratis de las 9:00 PM directamente.</span>
+                </div>
+            </a>
+
+        </div>
+
+        <p class="mt-6 text-[10px] text-center text-slate-400 leading-relaxed">
+            Se abrirá un canal directo y seguro en WhatsApp con el equipo oficial del CIP. Tu información está protegida.
+        </p>
+    </div>
+</div>
+
+<!-- CLIENT SIDE SCRIPT -->
+<script>
+    // Automate Current Year in Footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Smooth Accordion FAQs Logic
+    function toggleFaq(button) {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('span');
+        
+        // Toggle maximum height for elegant pure CSS transition
+        if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+            content.style.maxHeight = '0px';
+            icon.style.transform = 'rotate(0deg)';
+        } else {
+            content.style.maxHeight = content.scrollHeight + 'px';
+            icon.style.transform = 'rotate(180deg)';
+        }
+    }
+
+    // Modal Control Logic (Prevents Page Breaks)
+    function openModal() {
+        const modal = document.getElementById('cta-modal');
+        const modalBox = modal.querySelector('.scale-95');
+        
+        modal.classList.remove('hidden');
+        setTimeout(() => {
+            modal.classList.remove('opacity-0');
+            if (modalBox) {
+                modalBox.classList.remove('scale-95');
+                modalBox.classList.add('scale-100');
+            }
+        }, 10);
+    }
+
+    // Close Modal
+    function closeModal() {
+        const modal = document.getElementById('cta-modal');
+        const modalBox = modal.querySelector('.scale-100');
+        
+        if (modalBox) {
+            modalBox.classList.remove('scale-100');
+            modalBox.classList.add('scale-95');
+        }
+        modal.classList.add('opacity-0');
+        setTimeout(() => {
+            modal.classList.add('hidden');
+        }, 300);
+    }
+
+    // High Performance Smooth Parallax Logic
+    window.addEventListener('scroll', () => {
+        const scrolled = window.scrollY;
+        const parallaxBg = document.getElementById('hero-parallax-bg');
+        if (parallaxBg) {
+            // Apply parallax translation only when the Hero section is on screen
+            if (scrolled < window.innerHeight) {
+                // translate3d forces the browser to run calculations directly on GPU
+                parallaxBg.style.transform = `translate3d(0, ${scrolled * 0.4}px, 0)`;
+            }
+        }
+    });
+
+    // Interactive Entry Fade-In Logic (Premium Scroll Reveal)
+    window.addEventListener('load', () => {
+        // Simple and lightweight Intersection Observer for scroll animation reveals
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Assign to all cards and major titles (excluding the absolute parallax container)
+        const sectionsToReveal = document.querySelectorAll('section:not(.relative.min-h-\\[90vh\\]), .group, .bg-slate-950\\/60');
+        sectionsToReveal.forEach(section => {
+            section.classList.add('reveal-element');
+            observer.observe(section);
+        });
+    });
+</script>
+
+</body>
+</html>
